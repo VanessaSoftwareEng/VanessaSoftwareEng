@@ -1,64 +1,64 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=9C27B0&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Vanessa+G%C3%B3mez+L%C3%B3pez!;Software+Developer+%C2%B7+Backend+%26+Applied+AI;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Python+%C2%B7+Odoo+%C2%B7+SQL;Co-founder+of+Zelviq+Software+%26+Tech;Automation+with+n8n+%26+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=9C27B0&center=true&vCenter=true&width=750&lines=Hola%2C+soy+Vanessa+G%C3%B3mez+L%C3%B3pez!;Desarrolladora+de+Software+%C2%B7+Backend+%26+IA+aplicada;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Python+%C2%B7+Odoo+%C2%B7+SQL;Cofundadora+de+Zelviq+Software+%26+Tech;Automatizaci%C3%B3n+con+n8n+%26+IA" alt="Typing SVG" />
 </p>
 
 <h1 align="center">💻 Vanessa Gómez López 🤖</h1>
 
 <p align="center">
-  <b>Software Developer · Backend (C#/.NET, Python, Odoo) · Applied AI &amp; Automation</b><br/>
-  Co-founder of <b>Zelviq Software &amp; Tech</b><br/><br/>
-  🎓 Software Engineering Student (final semester)&nbsp;|&nbsp;👩‍💻 RIWI Bootcamp Graduate&nbsp;|&nbsp;📍 Medellín, Colombia
+  <b>Desarrolladora de Software · Backend (C#/.NET, Python, Odoo) · IA aplicada y automatización</b><br/>
+  Cofundadora de <b>Zelviq Software &amp; Tech</b><br/><br/>
+  🎓 Estudiante de Ingeniería de Software (último semestre)&nbsp;|&nbsp;👩‍💻 Egresada del bootcamp de RIWI&nbsp;|&nbsp;📍 Medellín, Colombia
 </p>
 
 ---
 
-## ✨ About Me
+## ✨ Sobre mí
 
-Software developer in my final semester of Software Engineering, focused on **backend development**, with experience in **applied AI, Odoo, automation and technical documentation**, and with a taste (and practice) for frontend. I combine development in **C#, ASP.NET Core, Python and SQL** with the ability to structure knowledge and document systems so other people can use and maintain them.
+Desarrolladora de software en el último semestre de Ingeniería de Software, enfocada en **desarrollo backend**, con experiencia en **IA aplicada, Odoo, automatización y documentación técnica**, y con gusto y práctica en frontend. Combino el desarrollo en **C#, ASP.NET Core, Python y SQL** con la capacidad de estructurar conocimiento y documentar sistemas para que otras personas puedan usarlos y mantenerlos.
 
-As co-founder of **Zelviq Software & Tech**, I deliver custom solutions to small and medium businesses end to end: bank statement extractors, CRMs and automations. At **Blackbird Labs** I have worked with knowledge bases for **RAG** systems, Human Resources modules in **Odoo**, and software manuals. I'm a graduate of the **RIWI** development bootcamp.
+Como cofundadora de **Zelviq Software & Tech**, entrego soluciones a la medida a pymes de principio a fin: extractores bancarios, CRM y automatizaciones. En **Blackbird Labs** he trabajado con bases de conocimiento para sistemas **RAG**, módulos de Recursos Humanos en **Odoo** y manuales de software. Soy egresada del bootcamp de **RIWI**.
 
-I'm looking for a developer role where AI and automation improve how companies operate.
-
----
-
-## 💼 Experience
-
-- 📚 **Technical Documentation Specialist** — Blackbird Labs · Sep 2026 – Present
-  Manuals, user guides and process documentation for a corporate client, with standardized format and versioning using Git and GitHub.
-- 🧩 **Backend Developer — ERP (Odoo)** — Blackbird Labs · Aug 2026 – Sep 2026
-  Custom modules, automations and web forms for Human Resources: a unified HR portal for 9 types of requests, payroll and leave automations, and automatic employee records from Recruitment.
-- 🧠 **Context Engineering — Applied AI & Frontend** — Blackbird Labs · Apr 2026 – Jul 2026
-  Knowledge bases for RAG systems (RAGFlow), frontend and UI design for a clinical lab app (ASP.NET Core, Razor Pages, Tailwind CSS, Alpine.js), and generative AI components that build agents from human definitions.
-- 🚀 **Co-founder & Developer** — Zelviq Software & Tech · Nov 2025 – Present
-  Custom software, electronic invoicing, online booking, websites and brand identity, with the full cycle: requirements, proposal, development, delivery and user manual.
+Busco un rol de desarrolladora donde la IA y la automatización mejoren la operación de las empresas.
 
 ---
 
-## 💡 What I Do
+## 💼 Experiencia
 
-- ⚙️ **Backend development** with **C#**, **ASP.NET Core**, **Python** and **Odoo**
-- 🗄️ **Database design and management** with **SQL Server** and **PostgreSQL**
-- 🧠 **Context engineering and RAG** — structuring knowledge for AI systems
-- 🔗 **API integration** (OpenRouter, Anthropic, Google Gemini) and agent SDKs
-- 🤖 **Process automation** with **n8n** and AI
-- 📝 **Technical documentation** — manuals and guides that people can actually use
-- 🌐 **Frontend** with Razor Pages, Tailwind CSS, Alpine.js and WordPress
-
----
-
-## 🎯 Current Focus
-
-- Documenting software and keeping documentation aligned with real changes
-- Building automation workflows that save time and reduce errors
-- Designing scalable backend architectures
-- Deepening my knowledge of applied AI and data engineering
+- 📚 **Especialista en Documentación Técnica** — Blackbird Labs · Sep 2026 – Actualidad
+  Manuales, guías de uso y documentación de procesos de software para un cliente corporativo, con formato y versiones estandarizados, usando Git y GitHub.
+- 🧩 **Desarrolladora Backend — ERP (Odoo)** — Blackbird Labs · Ago 2026 – Sep 2026
+  Módulos personalizados, automatizaciones y formularios web para Recursos Humanos: un portal unificado que centraliza 9 tipos de trámites, automatización de novedades de nómina y de vacaciones e incapacidades, y creación automática de fichas de empleado desde Reclutamiento.
+- 🧠 **Ingeniería de Contexto — IA aplicada y Frontend** — Blackbird Labs · Abr 2026 – Jul 2026
+  Bases de conocimiento para sistemas RAG (RAGFlow), frontend y diseño de interfaz de una aplicación clínica (ASP.NET Core, Razor Pages, Tailwind CSS, Alpine.js) y componentes de IA generativa que construyen agentes a partir de definiciones humanas.
+- 🚀 **Cofundadora y Desarrolladora** — Zelviq Software & Tech · Nov 2025 – Actualidad
+  Software a la medida, facturación electrónica, agendas de citas en línea, páginas web e identidad de marca, con el ciclo completo: levantamiento de necesidades, propuesta, desarrollo, entrega y manual de usuario.
 
 ---
 
-## 🛠️ Tech Stack
+## 💡 Qué hago
 
-### 🤖 AI & Automation
+- ⚙️ **Desarrollo backend** con **C#**, **ASP.NET Core**, **Python** y **Odoo**
+- 🗄️ **Diseño y gestión de bases de datos** con **SQL Server** y **PostgreSQL**
+- 🧠 **Ingeniería de contexto y RAG** — estructurar conocimiento para sistemas de IA
+- 🔗 **Integración de APIs** (OpenRouter, Anthropic, Google Gemini) y SDK de agentes
+- 🤖 **Automatización de procesos** con **n8n** e IA
+- 📝 **Documentación técnica** — manuales y guías que las personas sí pueden usar
+- 🌐 **Frontend** con Razor Pages, Tailwind CSS, Alpine.js y WordPress
+
+---
+
+## 🎯 En qué me enfoco ahora
+
+- Documentar software y mantener la documentación al día con los cambios reales
+- Construir flujos de automatización que ahorren tiempo y reduzcan errores
+- Diseñar arquitecturas backend escalables
+- Profundizar en IA aplicada e ingeniería de datos
+
+---
+
+## 🛠️ Tecnologías
+
+### 🤖 IA y Automatización
 <p align="left">
   <img src="https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-logo.png" width="48" alt="n8n"/>
   &nbsp;
@@ -67,7 +67,7 @@ I'm looking for a developer role where AI and automation improve how companies o
   <img src="https://img.shields.io/badge/Prompt_Engineering-4A148C?style=for-the-badge&logoColor=white" alt="Prompt Engineering"/>
 </p>
 
-### 💻 Backend Development
+### 💻 Desarrollo Backend
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" alt="Python"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="48" alt="C#"/>
@@ -76,7 +76,7 @@ I'm looking for a developer role where AI and automation improve how companies o
   <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo"/>
 </p>
 
-### 🗄️ Databases
+### 🗄️ Bases de datos
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" alt="PostgreSQL"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" alt="MySQL"/>
@@ -91,7 +91,7 @@ I'm looking for a developer role where AI and automation improve how companies o
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" width="48" alt="WordPress"/>
 </p>
 
-### 🧰 Tools
+### 🧰 Herramientas
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" alt="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" alt="GitHub"/>
@@ -102,28 +102,20 @@ I'm looking for a developer role where AI and automation improve how companies o
 
 ---
 
-## 🎓 Certifications
+## 🎓 Certificaciones
 
-- ✅ Automation with n8n and Artificial Intelligence
-- ✅ AI Development
-- ✅ Software Development – Advanced Path
-- ✅ Data Science and Engineering
-- ✅ Big Data Fundamentals
+- ✅ Automatización con n8n e Inteligencia Artificial
+- ✅ Desarrollo con IA
+- ✅ Desarrollo de Software – Ruta Avanzada
+- ✅ Ciencia e Ingeniería de Datos
+- ✅ Fundamentos de Big Data
 - ✅ Checkout Pro (Mercado Pago)
-- ✅ Intermediate Excel
-- ✅ Introduction to Python
+- ✅ Excel Intermedio
+- ✅ Introducción a Python
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=VanessaSoftwareEng&theme=radical&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-## 💌 Connect With Me
+## 💌 Contáctame
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vanessa-gomez-lopez">
@@ -140,9 +132,9 @@ I'm looking for a developer role where AI and automation improve how companies o
 ---
 
 <p align="center">
-  <b>💜 Building intelligent solutions, one automation at a time 💜</b>
+  <b>💜 Construyendo soluciones inteligentes, una automatización a la vez 💜</b>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=4A148C&fontAlignY=65" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Gracias%20por%20visitar&fontSize=20&fontColor=4A148C&fontAlignY=65" alt="footer"/>
 </p>
