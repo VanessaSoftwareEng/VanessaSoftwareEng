@@ -35,6 +35,21 @@ Busco un rol de desarrolladora donde la IA y la automatización mejoren la opera
 
 ---
 
+## 🚀 Proyectos destacados — Zelviq Software & Tech
+
+| Proyecto | Qué hace |
+|---|---|
+| 🧾 **IA y automatización en Loggro** | Lee facturas de compra y prepara los archivos para importarlos a la contabilidad |
+| 🏦 **Extractor bancario** | Procesa extractos en PDF, clasifica movimientos y genera un informe financiero |
+| 📬 **Avisos de declaración de renta** | Envía correos a los clientes de un contador antes de su fecha límite (Python y PostgreSQL) |
+| 🏠 **CRM inmobiliario** | Gestión de negociaciones y escrituración |
+| 📊 **Tablero de ventas** | Panel para hacer seguimiento a las ventas |
+| 🚗 **Reconstructor 3D de accidentes** | Simulación 3D para recrear accidentes · Finalista del Reto TIC INGETEC |
+| ☕ **Sitio web para una marca de café** | Página en WordPress con catálogo y pedidos por WhatsApp |
+| 🎤 **Innovamente 2026** | Demo educativo en la feria de Incolmotos Yamaha |
+
+---
+
 ## 💡 Qué hago
 
 - ⚙️ **Desarrollo backend** con **C#**, **ASP.NET Core**, **Python** y **Odoo**
@@ -60,7 +75,7 @@ Busco un rol de desarrolladora donde la IA y la automatización mejoren la opera
 
 ### 🤖 IA y Automatización
 <p align="left">
-  <img src="https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-logo.png" width="48" alt="n8n"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
   &nbsp;
   <img src="https://img.shields.io/badge/RAG-9C27B0?style=for-the-badge&logoColor=white" alt="RAG"/>
   <img src="https://img.shields.io/badge/Context_Engineering-6E48AA?style=for-the-badge&logoColor=white" alt="Context Engineering"/>
@@ -98,6 +113,7 @@ Busco un rol de desarrolladora donde la IA y la automatización mejoren la opera
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" alt="VS Code"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rider/rider-original.svg" width="48" alt="Rider"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="48" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
 </p>
 
 ---
