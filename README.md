@@ -120,14 +120,27 @@ Busco un rol de desarrolladora donde la IA y la automatización mejoren la opera
 
 ## 🎓 Certificaciones
 
-- ✅ Automatización con n8n e Inteligencia Artificial
-- ✅ Desarrollo con IA
-- ✅ Desarrollo de Software – Ruta Avanzada
-- ✅ Ciencia e Ingeniería de Datos
-- ✅ Fundamentos de Big Data
-- ✅ Checkout Pro (Mercado Pago)
-- ✅ Excel Intermedio
-- ✅ Introducción a Python
+**Riwi.io**
+- ✅ Desarrollo de Software con Enfoque en Back-End, Nivel Junior (2026)
+- ✅ Desarrolladora de Software – Ruta Avanzada (2025)
+
+**Microsoft**
+- ✅ Configure Database Authentication and Authorization (2026)
+- ✅ Develop Azure Functions (2026)
+
+**IA y automatización**
+- ✅ Generative AI for Executives – AWS (2026)
+- ✅ Introduction to Generative AI – Google Cloud Skills Boost (2026)
+- ✅ Automatizaciones con n8n e Inteligencia Artificial – Raiola Networks (2026)
+- ✅ Masterclass de Automatizaciones con IA – Raiola Networks (2026)
+- ✅ Desarrollo con IA – BIG school (2025)
+
+**Datos y otras**
+- ✅ Ciencia e Ingeniería de Datos – Ciudadela Arroba Medellín (2024)
+- ✅ Fundamentos de Big Data – I.U. Pascual Bravo (2024)
+- ✅ Iniciación a Python – I.U. Pascual Bravo (2024)
+- ✅ Excel intermedio – Ciudadela Arroba Medellín (2024)
+- ✅ Checkout Pro – MercadoPago Developers (2025)
 
 ---
 
